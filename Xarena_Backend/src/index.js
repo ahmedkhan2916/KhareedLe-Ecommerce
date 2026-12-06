@@ -1,4 +1,4 @@
-
+import "./slow-buffer-compat.js";
 import connectDB from "./DB/index.js"
 import {app} from "./app.js";
 

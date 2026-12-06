@@ -115,7 +115,7 @@ function Login() {
           "radial-gradient(circle at top left, rgba(255, 122, 61, 0.2), transparent 32%), radial-gradient(circle at bottom right, rgba(0, 198, 255, 0.18), transparent 28%), linear-gradient(135deg, #0d1321 0%, #121c2d 45%, #f7f3ec 45%, #f4efe7 100%)",
       }}
     >
-      <div className="pointer-events-none absolute left-[-100px] top-[-120px] h-[420px] w-[420px] rounded-full bg-[rgba(255,153,0,0.26)] opacity-70 blur-[90px]" />
+      <div className="pointer-events-none absolute left-[-100px] top-[-120px] h-[420px] w-[420px] rounded-full bg-[rgba(255,0,0,0.91)] opacity-70 blur-[90px]" />
       <div className="pointer-events-none absolute bottom-[-120px] right-[-120px] h-[420px] w-[420px] rounded-full bg-[rgba(0,187,255,0.24)] opacity-70 blur-[90px]" />
 
       <div className="relative z-[1] mx-auto grid max-h-[calc(100dvh-clamp(24px,6vh,64px))] w-full max-w-[1280px] grid-cols-[minmax(320px,0.95fr)_minmax(320px,1.05fr)] overflow-hidden rounded-[32px] bg-[rgba(255,255,255,0.82)] shadow-[0_24px_80px_rgba(5,10,20,0.22)] backdrop-blur-[14px] max-[900px]:max-h-none max-[900px]:max-w-[720px] max-[900px]:grid-cols-1 max-[640px]:max-h-none max-[640px]:w-full max-[640px]:rounded-[24px]">
